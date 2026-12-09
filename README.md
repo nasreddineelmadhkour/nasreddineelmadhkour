@@ -7,7 +7,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nasreddineelmadhkour&label=PROFILE%20VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=nasreddineelmadhkour&label=PROFILE%20VIEWS&color=0088CC&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/nasmadh">
     <img src="https://img.shields.io/badge/LinkedIn-nasmadh-071526?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Email-Outlook-071526?style=for-the-badge&logo=microsoft-outlook&logoColor=00C4B4" alt="Email" />
   </a>
   <a href="https://fb.com/nasreddine.elmadkour">
-    <img src="https://img.shields.io/badge/Facebook-Profile-071526?style=for-the-badge&logo=facebook&logoColor=7B61FF" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-Profile-071526?style=for-the-badge&logo=facebook&logoColor=94A3B8" alt="Facebook" />
   </a>
 </div>
 
