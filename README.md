@@ -1,47 +1,47 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/nasmadh">
-    <img src="./header.svg" alt="Nasreddine El Madhkour — Futuristic NM Interface" width="100%" />
+    <img src="./nexus-core.svg" alt="Nasreddine El Madhkour — NM Futuristic Engineering Interface" width="100%" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nasreddineelmadhkour&label=SYSTEM%20VIEWS&color=00A896&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=nasreddineelmadhkour&label=PROFILE%20VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/nasmadh">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-00E5FF?style=for-the-badge&logo=linkedin&logoColor=03070E" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-nasmadh-071526?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
   <a href="mailto:nasreddine.elmadhkour@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Outlook-0A1322?style=for-the-badge&logo=microsoft-outlook&logoColor=00E5FF" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Outlook-071526?style=for-the-badge&logo=microsoft-outlook&logoColor=00C4B4" alt="Email" />
   </a>
   <a href="https://fb.com/nasreddine.elmadkour">
-    <img src="https://img.shields.io/badge/Facebook-Follow-0A1322?style=for-the-badge&logo=facebook&logoColor=00E5FF" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-Profile-071526?style=for-the-badge&logo=facebook&logoColor=7B61FF" alt="Facebook" />
   </a>
 </div>
 
 ---
 
-### `// SYSTEM TELEMETRY & ACTIVE WORK`
+### `// ACTIVE ENGINEERING & SYSTEM MODULES`
 
-- ⚙️ **Petroleum & Port Terminal Platform:** Design and full-stack development of a web platform managing petroleum and port terminal logistics, tank storage inventory, operational workflows, and billing (*Vue.js, Node.js, SQL Server*).
-- 🔭 **Deep Learning & AI:** Working on [IA Detection Deep-learning](https://github.com/nasreddineelmadhkour/IA-Detection-deep-learning)
-- 🌱 **Continuous Upskilling:** Expanding expertise across **Node.js • Vue.js • .NET**
-- 💬 **Core Stack:** Ask me about **Spring, Vue, Flutter & System Architecture**
-- ⚡ **Fun Fact:** *I am Funny* 😄
-
----
-
-### `// FEATURED SYSTEMS & ARCHITECTURE`
-
-- **Oil & Gas Terminal Logistics, Storage & Billing Platform**
-  - End-to-end web system covering marine operations (loading, discharging, transfers), tank inventory & stock reconciliation, operational validation workflows, and automated billing & reporting (PDF / Excel).
-  - **Tech Stack:** Vue.js • Node.js / Express • SQL Server • Automated Reporting
-- **Enterprise & Mobile Engineering**
-  - Full-stack web applications, REST APIs, and cross-platform mobile apps with **Spring Boot**, **Flutter**, **Docker**, and **Jenkins**.
+- ⚡ **Petroleum & Port Terminal Operations Platform:** Design and full-stack development of a web platform managing terminal logistics, tank storage inventory, operational workflows, and automated billing (*Vue.js, Node.js, SQL Server*).
+- 🧠 **AI & Deep Learning Research:** Building [IA Detection Deep-learning](https://github.com/nasreddineelmadhkour/IA-Detection-deep-learning) focused on intelligent detection pipelines.
+- 🚀 **Continuous Stack Evolution:** Scaling modern capabilities across **Node.js • Vue.js • .NET**.
+- 💬 **Architecture & Engineering:** Ask me about **Spring, Vue, Flutter & System Design**.
+- 😄 **Fun Fact:** *I am Funny* — turning complex systems and tough bugs into smooth engineering stories.
 
 ---
 
-### `// LANGUAGES & INDUSTRIAL TECH STACK`
+### `// CORE ARCHITECTURE HIGHLIGHTS`
+
+| System Domain | Key Engineering Scope | Stack & Tooling |
+| :--- | :--- | :--- |
+| **Terminal Logistics, Storage & Billing** | End-to-end platform for petroleum & port terminal operations, tank stock management, workflow validation, and automated billing/reporting | `Vue.js` `Node.js` `Express` `SQL Server` |
+| **AI & Computer Vision** | Deep-learning detection models and experimental inference workflows | `Python` `Deep Learning` `Git` |
+| **Cross-Platform & Enterprise Apps** | Backend services, REST APIs, and mobile/desktop applications with automated build & deployment pipelines | `Spring Boot` `Flutter` `Docker` `Jenkins` |
+
+---
+
+### `// LANGUAGES & TECH STACK`
 
 <p align="left">
   <a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/></a>
