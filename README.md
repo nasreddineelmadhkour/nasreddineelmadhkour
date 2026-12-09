@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/nasmadh">
-    <img src="./nexus-core.svg" alt="Nasreddine El Madhkour — NM Futuristic Engineering Interface" width="100%" />
+    <img src="./nexus-core-v2.svg" alt="Nasreddine El Madhkour — NM Futuristic Engineering Interface" width="100%" />
   </a>
 </div>
 
